@@ -31,6 +31,8 @@
 ## 3D MODEL OF SPRINT 1.  
 
 ## BALL HOLDER
+![WhatsApp Image 2020-02-18 at 8 27 08 PM](https://user-images.githubusercontent.com/60043925/74747669-4f265500-528d-11ea-9015-2daac4bbebf7.jpeg)
+
 
 ## SUPPORT
 
