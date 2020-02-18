@@ -12,6 +12,8 @@ List of Items Required:
 9.	Microswitch
 
 SPRINT 1-  HANDLING UNIT AND SENSING UNIT
+![image](https://user-images.githubusercontent.com/60043925/74704687-51f65b00-5237-11ea-9172-144dfd4df14f.png)
+
  
 
 
