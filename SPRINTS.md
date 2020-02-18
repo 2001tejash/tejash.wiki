@@ -11,7 +11,7 @@ List of Items Required:
 8.	IR sensor
 9.	Microswitch
 
-# SPRINT 1- 
+# SPRINT 1
 ## HANDLING UNIT AND SENSING UNIT
 
 ![image](https://user-images.githubusercontent.com/60043925/74704687-51f65b00-5237-11ea-9172-144dfd4df14f.png)
@@ -62,5 +62,7 @@ DC MOTOR WITH HOLDER
 POTENTIOMETER.
  ![image](https://user-images.githubusercontent.com/60043925/74704895-f7a9ca00-5237-11ea-8fa9-b3e9955fb969.png)
 
-BILL OF MATERIALS
+## BILL OF MATERIALS
+![image](https://user-images.githubusercontent.com/60043925/74705188-093fa180-5239-11ea-8b2c-5cc3d038a193.png)
+
  
