@@ -1,5 +1,5 @@
-Virtual impletation
-List of Items Required:
+# Virtual implementation
+## List of Items Required:
 
 1.	PVC Pipe through which a ping pong ball will just fit
 2.	Wires
