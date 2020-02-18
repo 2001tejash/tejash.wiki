@@ -43,6 +43,12 @@
 ## CIRCUIT DIAGRAM OF SPRINT 2.
 ![](https://user-images.githubusercontent.com/60043925/74746692-d4a90580-528b-11ea-9538-8d58a49b7940.png)
 
+## STATEFLOW OF SPRINT 2
+
+## 3D MODEL OF SPRINT 2
+## CYLINDRICAL SURFACE 
+![WhatsApp Image 2020-02-18 at 8 34 30 PM](https://user-images.githubusercontent.com/60043925/74748240-336f7e80-528e-11ea-9e6a-d8f26e36b7ac.jpeg)
+
 
 
 
