@@ -58,9 +58,10 @@ FLOW CAHRT OF SPRINT 2
 
  
 DC MOTOR WITH HOLDER
- ![image](https://user-images.githubusercontent.com/60043925/74704895-f7a9ca00-5237-11ea-8fa9-b3e9955fb969.png)
+
 
 POTENTIOMETER.
+ ![image](https://user-images.githubusercontent.com/60043925/74704895-f7a9ca00-5237-11ea-8fa9-b3e9955fb969.png)
 
 BILL OF MATERIALS
  
