@@ -4,7 +4,7 @@
 1.	PVC Pipe through which a ping pong ball will just fit
 2.	Wires
 3.	Suitable container 
-4.	TWO 6V DC motor 13000 RPM
+4.	TWO 12V DC motor 500 RPM
 5.	DC motor clamp
 6.	Potentiometer.
 7.	Relay module
