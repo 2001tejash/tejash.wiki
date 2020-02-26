@@ -1,7 +1,7 @@
 # Virtual implementation
 ## List of Items Required:
 
-1.	PVC Pipe through which a ping pong ball will just fit
+1.	PVC Pipe
 2.	Wires
 3.	Suitable container 
 4.	TWO 12V DC motor 500 RPM
