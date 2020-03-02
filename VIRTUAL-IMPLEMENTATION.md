@@ -19,6 +19,7 @@
 
 ## 3D MODEL OF HANDLING UNIT 
 
+![WhatsApp Image 2020-03-01 at 10 19 37 PM](https://user-images.githubusercontent.com/60094519/75664110-f1840680-5c97-11ea-844f-1c5dc5f730fe.jpeg)
 
 
 
@@ -31,7 +32,7 @@
 
 ## STATEFLOW OF SENSING UNIT.
 
-
+![Screenshot (48)](https://user-images.githubusercontent.com/60094519/75664296-3f990a00-5c98-11ea-9860-ff9db5d36cd0.png)
 
 
 
@@ -56,6 +57,11 @@
 
 
 # BILL OF MATERIALS
+![Screenshot (54)](https://user-images.githubusercontent.com/60043925/75665355-08c3f380-5c9a-11ea-8ed0-ac119e9d891a.png)
+
+# BALL LAUNCHER
+![WhatsApp Image 2020-03-02 at 4 37 30 PM](https://user-images.githubusercontent.com/60043925/75671231-4af23280-5ca4-11ea-878b-d2c9e0cb61a0.jpeg)
 
 
- 
+ # FUNCTIONS SPECIFICATIONS.
+![WhatsApp Image 2020-03-02 at 4 21 14 PM](https://user-images.githubusercontent.com/60043925/75670137-3745cc80-5ca2-11ea-9dd2-de4ff3a62a6e.jpeg)
