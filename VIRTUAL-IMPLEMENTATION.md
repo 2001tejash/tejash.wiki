@@ -99,11 +99,65 @@
 # FUNCTION SPECIFICATIONS.
 |s1.no|Functions|Specifications|
 |-----|---------|--------------|
-|1|Store balls|Store maximum of 7 balls.Length of the storing pipe will be atleast 10cm|
-|2|Speed variation|Two speed variations one is high and other low|
-|3|Indicate the ball passing|Upto 50msec,indicates that ball is passing|
-|4|Rotation speed|Motor rotates at 1000 rpm|
+|1|Store balls|Store maximum of 7 balls .Length of the cylindrical pipe is 10cm and ball collector of radius 4 cm|
+|2|Ball releasing|servo motor releases the ball at particular interval of time|
+|3|Indicate the ball passing| IR sensor Senses the ball and  led indicates for 2sec|
+|2|Speed variation| Two speed are available one is high and other low|
+|4|Rotation speed|Motor rotates at 1000 rpm and perfectly projects the ball|
 |5|Launching distance|The minimum launching distance is 5 meter and maximum 10 meter|
+
+
+
+
+
+
+ # INTERFACE PERFORMANCE SPECIFICATION
+## SUB SYSTEMS IDENTIFIED.
+1.HANDLING UNIT.
+2.SENSING UNIT.
+3.LAUNCHING UNIT.
+
+|HANDLING UNIT|SENSING UNIT|LAUNCHING UNIT|
+|-------------|------------|--------------|
+|Material Interaction|-|√|
+|Data Interaction|√|-|
+|Spatial Interaction|√|√|
+
+|SENSING UNIT|LAUNCHING UNIT|HANDLING UNIT|
+|-------------|------------|--------------|
+|Material Interaction|√|√|
+|Data Interaction|-|-|
+|Spatial Interaction|√|√|
+
+|HANDLING UNIT|SENSING UNIT|LAUNCHING UNIT|
+|-------------|------------|--------------|
+|Material Interaction|√|-|
+|Data Interaction|-|√|
+|Spatial Interaction|-|√|
+
+
+
+|LAUNCHING UNIT|HANDLING UNIT|SENSING UNIT|
+|-------------|------------|--------------|
+|Material Interaction|-|Specification : 1.Balls come in contact with dc motors and launches.|
+|Data interaction|Specificatoins :1.Ir sensor senses the ball and count the number of balls and display it(digital). 2.Subsystems are connected to each other with no degrees of freedom.|-|
+|Spatial interaction|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|Specifications 1)Degrees of freedom :2(for rotating the wheels to launch the ball) 2)Subsystems are connected to each other with no degrees of freedom apart from the mentioned|   
+
+|SENSING UNIT|LAUNCHING UNIT|HANDLING UNIT|
+|-------------|------------|--------------|
+|Material interaction|Specification : 1.Balls come in contact with dc motors and launches.| Specifications : 1.Degrees of freedom-1 2.Servo motor releases the ball at particular interval of time |
+|Data interaction|-|-|
+|Spatial interaction|Specification :1. Degrees of freedom-2(for rotation of wheels for launching the ball) 2.Subsystems are connected to each other with no degrees of freedom|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|
+
+|LAUNCHING UNIT|HANDLING UNIT|SENSING UNIT|
+|-------------|------------|--------------|
+|Material intercation|Specifications : 1.Degrees of freedom-1 2.Servo motor releases the ball at particular interval of time |-|
+|Data interaction|-|Specificatoins :1.Ir sensor senses the ball and count the number of balls and display it(digital). 2.Subsystems are connected to each other with no degrees of freedom.|
+|Spatial interaction|-|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|  
+
+
+
+                   
 # MOTOR SIZING AND BATTREY SIZING.
 ## Approximate load driven by motor is 500 grams.
 ##  Required radius of driving motors is 4 cm.
