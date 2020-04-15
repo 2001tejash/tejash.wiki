@@ -56,7 +56,8 @@
 
 ## STATEFLOW OF LAUNCHING UNIT
 
-![Screenshot (27)](https://user-images.githubusercontent.com/60043925/75846485-7e4ad380-5e02-11ea-8792-a81fa2c4fd0b.png)
+![Screenshot (37)](https://user-images.githubusercontent.com/60043925/79321004-5170fc80-7f28-11ea-8b0c-0b40494d48c1.png)
+
 
 
 
@@ -69,7 +70,7 @@
 
 # CIRCUIT DIAGRAM OF ASSEMBLED UNIT.
 ![Screenshot (31)](https://user-images.githubusercontent.com/60043925/79300725-3214a800-7f05-11ea-9bbf-e1aa37ff9da8.png)
-
+![Screenshot (38)](https://user-images.githubusercontent.com/60043925/79320905-28e90280-7f28-11ea-989e-e8ac200f8b6e.png)
 
 
 # BILL OF MATERIALS
@@ -94,6 +95,7 @@
 |3|WHEELS||DIAMETER OF 5 cm|1||
 |4|DC MOTOR HOLDER|ACRYLIC SHEET|LENGTH OF 18 cm * WIDTH OF 7 cm|2|LASER CUTTING AND FINISHING|
 |5|DC MOTORS|||2||
+|6|NUTS AND BOLTS||LENGTH OF 10 mm|10||
 
 
 # FUNCTION SPECIFICATIONS.
