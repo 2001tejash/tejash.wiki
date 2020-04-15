@@ -161,6 +161,6 @@
 # MOTOR SIZING AND BATTREY SIZING.
 ## Approximate load driven by motor is 500 grams.
 ##  Required radius of driving motors is 4 cm.
-## After calculation torque=0.2
-## The required rpm of the motor is 500 rpm.
+## After calculation torque=0.1.
+## The required rpm of the motor is 1000 rpm.
 ## volatge supplied is 12v.
