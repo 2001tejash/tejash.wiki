@@ -22,7 +22,8 @@
 
 ## 3D MODEL OF HANDLING UNIT 
 
-![WhatsApp Image 2020-03-01 at 10 19 37 PM](https://user-images.githubusercontent.com/60094519/75664110-f1840680-5c97-11ea-844f-1c5dc5f730fe.jpeg)
+![WhatsApp Image 2020-04-19 at 2 52 40 PM](https://user-images.githubusercontent.com/60043925/79684483-58ad4880-824f-11ea-864e-f958fc75835b.jpeg)
+
 
 ## STATEFLOW OF HANDLING UNIT.
 ![WhatsApp Image 2020-04-12 at 12 23 07 PM](https://user-images.githubusercontent.com/60043925/79300618-e3ffa480-7f04-11ea-969c-3106a002c800.jpeg)
@@ -55,8 +56,9 @@
 
 
 ## STATEFLOW OF LAUNCHING UNIT
+![Screenshot (43)](https://user-images.githubusercontent.com/60043925/79684834-015ca780-8252-11ea-9471-a516d2fc6950.png)
 
-![Screenshot (37)](https://user-images.githubusercontent.com/60043925/79321004-5170fc80-7f28-11ea-8b0c-0b40494d48c1.png)
+
 
 
 
@@ -70,7 +72,9 @@
 
 # CIRCUIT DIAGRAM OF ASSEMBLED UNIT.
 ![Screenshot (31)](https://user-images.githubusercontent.com/60043925/79300725-3214a800-7f05-11ea-9bbf-e1aa37ff9da8.png)
-![Screenshot (38)](https://user-images.githubusercontent.com/60043925/79320905-28e90280-7f28-11ea-989e-e8ac200f8b6e.png)
+# STATEFLOW.
+![Screenshot (44)](https://user-images.githubusercontent.com/60043925/79684848-15080e00-8252-11ea-8615-619173992dc6.png)
+
 
 
 # BILL OF MATERIALS
@@ -101,68 +105,49 @@
 # FUNCTION SPECIFICATIONS.
 |s1.no|Functions|Specifications|
 |-----|---------|--------------|
-|1|Store balls|Store maximum of 7 balls .Length of the cylindrical pipe is 10cm and ball collector of radius 4 cm|
-|2|Ball releasing|servo motor releases the ball at particular interval of time|
-|3|Indicate the ball passing| IR sensor Senses the ball and  led indicates for 2sec|
-|2|Speed variation| Two speed are available one is high and other low|
-|4|Rotation speed|Motor rotates at 1000 rpm and perfectly projects the ball|
-|5|Launching distance|The minimum launching distance is 5 meter and maximum 10 meter|
+|1|Store balls|Store maximum of 7 balls .Length of the cylindrical pipe is 10 cm and ball collector of radius 4 cm|
+|2|Ball releasing|servo motor releases the ball at interval of 1 sec|
+|3|Indicate the ball passing| IR sensor Senses the ball,gives the output 1 and  led indicates for 2 sec|
+|4|Speed variation| Two speed are available one is high and other low|
+|5|Rotation speed|Motor rotates at 1000 rpm and perfectly projects the ball|
+|6|Launching distance|The minimum launching distance is 5 meter and maximum 10 meter|
 
 
-
-
-
-
- # INTERFACE PERFORMANCE SPECIFICATION
-## SUB SYSTEMS IDENTIFIED.
-1.HANDLING UNIT.
-2.SENSING UNIT.
-3.LAUNCHING UNIT.
-
-|HANDLING UNIT|SENSING UNIT|LAUNCHING UNIT|
-|-------------|------------|--------------|
-|Material Interaction|-|√|
-|Data Interaction|√|-|
-|Spatial Interaction|√|√|
-
-|SENSING UNIT|LAUNCHING UNIT|HANDLING UNIT|
-|-------------|------------|--------------|
-|Material Interaction|√|√|
-|Data Interaction|-|-|
-|Spatial Interaction|√|√|
-
-|HANDLING UNIT|SENSING UNIT|LAUNCHING UNIT|
-|-------------|------------|--------------|
-|Material Interaction|√|-|
-|Data Interaction|-|√|
-|Spatial Interaction|-|√|
-
-
-
-|LAUNCHING UNIT|HANDLING UNIT|SENSING UNIT|
-|-------------|------------|--------------|
-|Material Interaction|-|Specification : 1.Balls come in contact with dc motors and launches.|
-|Data interaction|Specificatoins :1.Ir sensor senses the ball and count the number of balls and display it(digital). 2.Subsystems are connected to each other with no degrees of freedom.|-|
-|Spatial interaction|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|Specifications 1)Degrees of freedom :2(for rotating the wheels to launch the ball) 2)Subsystems are connected to each other with no degrees of freedom apart from the mentioned|   
-
-|SENSING UNIT|LAUNCHING UNIT|HANDLING UNIT|
-|-------------|------------|--------------|
-|Material interaction|Specification : 1.Balls come in contact with dc motors and launches.| Specifications : 1.Degrees of freedom-1 2.Servo motor releases the ball at particular interval of time |
-|Data interaction|-|-|
-|Spatial interaction|Specification :1. Degrees of freedom-2(for rotation of wheels for launching the ball) 2.Subsystems are connected to each other with no degrees of freedom|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|
-
-|LAUNCHING UNIT|HANDLING UNIT|SENSING UNIT|
-|-------------|------------|--------------|
-|Material intercation|Specifications : 1.Degrees of freedom-1 2.Servo motor releases the ball at particular interval of time |-|
-|Data interaction|-|Specificatoins :1.Ir sensor senses the ball and count the number of balls and display it(digital). 2.Subsystems are connected to each other with no degrees of freedom.|
-|Spatial interaction|-|Specifications: 1.Degrees of freedom-0 2.Subsystems are connected to each other with no degrees of freedom apart from the mentioned|  
-
-
-
-                   
 # MOTOR SIZING AND BATTREY SIZING.
-## Approximate load driven by motor is 500 grams.
-##  Required radius of driving motors is 4 cm.
-## After calculation torque=0.1.
-## The required rpm of the motor is 1000 rpm.
-## volatge supplied is 12v.
+
+## DC motor
+## Motor sizing
+WEIGHT OF THE BALL IS=5 *10^-3 kg.
+
+DIAMETER OF THE BALL IS=5 cm.
+
+TORQUE=m*g*D/2
+
+TORQUE=(5 * 10^-3 * 10 * 5)/2
+
+TORQUE=0.125 kg-cm.
+
+REQUIRED RPM OF THE MOTOR IS N=1000 rpm.
+## BATTERY SIZING
+
+Power = (2 * pi * N * T)/60 = (2 * 3.14 * 1000*0.125)/60
+= 13.083 Watt
+
+## SERVO MOTOR
+
+TORQUE=10 Kg-cm.
+
+OPERATING SPEED=0.2 degree/sec.
+
+REQUIRED RPM OF THE MOTOR N =0.2*0.8=0.16
+## BATTERY SIZING
+Power = (2 *pi * N * T)/60 = (2 * 3.14 * 0.16 * 10* (10^-2))/60
+= 0.00167 Watt
+## TOTAL POWER CONSUMPTION
+P=0.0167+13.083
+P=13.084
+
+## SUPPLIED VOLTAGE IS 12 V.
+
+ZIP FOLDER CONSISTING THE ASSEMBLY AND PARTS.
+[ASSEMBLED PARTS.zip](https://github.com/I-Division-2019-20-Even/Repo-05/files/4496043/ASSEMBLED.PARTS.zip)
